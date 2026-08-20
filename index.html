@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yadav Ji 🎂</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Poppins:wght@400;600;700&display=swap');
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Poppins,sans-serif;color:#38232d;background:linear-gradient(135deg,#fff5f7,#ffe4ee,#fff7ed);overflow-x:hidden}
+section{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:45px 16px}.card{width:min(850px,94vw);padding:38px 24px;text-align:center;border-radius:30px;background:#ffffffb8;backdrop-filter:blur(12px);box-shadow:0 20px 60px #78304720}
+h1,h2{font-family:Caveat,cursive}h1{font-size:clamp(4.5rem,16vw,8rem);line-height:.8;margin:15px 0}h2{font-size:clamp(3rem,9vw,5rem);margin:8px 0 15px}p{line-height:1.65}
+button{border:0;border-radius:999px;padding:13px 22px;background:#e9577d;color:white;font-weight:700;cursor:pointer;box-shadow:0 9px 22px #e9577d40;transition:.2s}button:hover{transform:translateY(-3px)}
+.float{position:absolute;font-size:2rem;opacity:.65;animation:f 4s ease-in-out infinite}.a{left:8%;top:12%}.b{right:8%;top:18%;animation-delay:1s}.c{left:10%;bottom:12%;animation-delay:2s}.d{right:10%;bottom:18%;animation-delay:3s}@keyframes f{50%{transform:translateY(-20px) rotate(7deg)}}
+.heart{font-size:2.5rem;animation:p 1.2s infinite}@keyframes p{50%{transform:scale(1.2)}}
+.boxes{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;max-width:650px;margin:25px auto}.box{height:115px;border-radius:20px;background:#f39ab5;display:grid;place-items:center;font-size:3rem;cursor:pointer;transition:.25s}.box:hover{transform:translateY(-7px) rotate(-3deg)}.reveal{min-height:55px;padding:12px;border-radius:18px;background:#fff2f6;margin:12px auto 22px;max-width:650px;font-weight:600}
+.choice{height:170px;position:relative;max-width:600px;margin:auto}.choice button{position:absolute}.me{left:18%;top:55%}.you{right:18%;top:55%}.tease{font:700 2rem Caveat;display:none;margin:8px}
+.click{max-width:560px;margin:14px auto;padding:22px;border-radius:22px;background:white;box-shadow:0 10px 30px #50202a12;cursor:pointer;transition:.2s}.click:hover{transform:rotate(-1deg) scale(1.02)}
+.envelope{width:210px;height:145px;margin:25px auto;background:#f39ab5;border-radius:12px;display:grid;place-items:center;font-size:3rem;cursor:pointer;box-shadow:0 15px 35px #50202a25}
+.letter{display:none;max-width:650px;margin:auto;padding:25px;text-align:left;background:#fffdf8;border-radius:12px;font:1.45rem/1.5 Caveat;box-shadow:0 10px 30px #3c1e1418}.letter.show{display:block}
+#final{background:linear-gradient(135deg,#49232f,#8e3e5a);color:white}.final{background:#ffffff1c;color:white}.confetti{position:fixed;top:-20px;z-index:99;animation:fall linear forwards;pointer-events:none}@keyframes fall{to{transform:translateY(110vh) rotate(700deg);opacity:0}}
+footer{text-align:center;padding:20px;font-size:.8rem;opacity:.55}
+@media(max-width:600px){.boxes{grid-template-columns:repeat(2,1fr)}.box:last-child{grid-column:1/3}}
+</style>
+</head>
+<body>
+
+<section id="home"><span class="float a">🎈</span><span class="float b">✨</span><span class="float c">💗</span><span class="float d">🦋</span>
+<div class="card"><div class="heart">❤️</div><p>For someone who is definitely NOT getting older gracefully...</p><h1>Yadav Ji</h1><p>Happy 18th, Baby 😼</p><br><button onclick="go('start')">Open it 🎁</button></div></section>
+
+<section id="start"><div class="card"><h2>Happy Birthday 😼</h2><p>Okay fine... today is your day.</p><p>Don't get too excited.</p><br><button onclick="go('boxes')">There's something for you ↓</button></div></section>
+
+<section id="boxes"><div class="card"><h2>Pick a box 🎁</h2><p>Don't overthink it.</p>
+<div class="boxes"><div class="box" onclick="box(0)">🎁</div><div class="box" onclick="box(1)">🎁</div><div class="box" onclick="box(2)">🎁</div><div class="box" onclick="box(3)">🎁</div><div class="box" onclick="box(4)">🎁</div></div>
+<div class="reveal" id="reveal">Choose one 😌</div><button onclick="go('rage')">Now answer something 😼</button></div></section>
+
+<section id="rage"><div class="card"><h2>Be honest. 😼</h2><p>Who loves the other one more?</p>
+<div class="choice"><button class="me" onclick="rage()">Me, obviously 😌</button><button class="you" id="you" onmouseover="run()" onclick="run()">You 😌</button></div>
+<div class="tease" id="tease"></div><button onclick="go('cards')">You survived. Barely.</button></div></section>
+
+<section id="cards"><div class="card"><h2>Things I won't admit twice 😒</h2>
+<div class="click" onclick="reveal(this,'You are actually very cute. Don’t let this reach your ego.')"><b>Tap me 👀</b></div>
+<div class="click" onclick="reveal(this,'Your childish side is annoyingly adorable.')"><b>Definitely don't tap this 😶</b></div>
+<div class="click" onclick="reveal(this,'Fine. You are handsome too. Happy now? 😭')"><b>Last one. Promise. 🤨</b></div>
+<button onclick="go('letter')">One last thing 💌</button></div></section>
+
+<section id="letter"><div class="card"><h2>Okay... this one's real. ❤️</h2><p>Click the envelope.</p><div class="envelope" onclick="openLetter()">💌</div>
+<div class="letter" id="letterText">
+<p><b>Yadav ji,</b></p><p>Happy Birthday ❤️</p>
+<p>I may not be there with you today, but I hope this little surprise makes you smile, though I know you already are 😼.</p>
+<p>We've only just started making our memories, but you've already become someone really special to me.</p>
+<p>Kabhi kabhi tera sir phodne ka mann hota hai... but tu hai bhi toh mera naa... isliye seh leti hoon 🫶</p>
+<p><b>Bhale tu 18 ho gaya ho par merese toh chota hi rahega, bacche 😘😋</b></p>
+<p>— <b>Bauni</b> 💗</p></div><br><button onclick="go('final')">Last surprise ✨</button></div></section>
+
+<section id="final"><div class="card final"><div style="font-size:4rem">🎂</div><h2>Happy Birthday, Baby ❤️</h2><p>Now go enjoy being 18.</p><p style="font:2.2rem Caveat">But remember...<br>mere liye toh tu baccha hi rahega 😌</p><button onclick="celebrate()">Okay okay, I'm done 😭</button><p id="end"></p></div></section>
+<footer>Made by Bauni, with love & a little bit of bullying ❤️</footer>
+
+<script>
+function go(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
+const m=["Your patience with me 🫶","That childish side I secretly love 🥹","Handsome. Unfortunately. 😒","Cute too. Don't let it get to your head 😼","Okay fine... I like you a lot ❤️"];
+function box(i){document.getElementById('reveal').textContent=m[i]}
+function run(){let b=document.getElementById('you');b.style.left=(15+Math.random()*65)+'%';b.style.top=(20+Math.random()*65)+'%';b.style.right='auto';document.getElementById('tease').style.display='block';document.getElementById('tease').textContent='Nice try 😭'}
+function rage(){document.getElementById('tease').style.display='block';document.getElementById('tease').textContent='Wrong. I love you more. Obviously. 😌❤️'}
+function reveal(e,t){e.innerHTML='<b>'+t+'</b>';e.style.background='#fff0f4'}
+function openLetter(){document.getElementById('letterText').classList.add('show')}
+function celebrate(){let s=['❤️','✨','🎈','🎂','💗','🥳','💕','😼'];for(let i=0;i<75;i++){let e=document.createElement('div');e.className='confetti';e.textContent=s[Math.floor(Math.random()*s.length)];e.style.left=Math.random()*100+'vw';e.style.animationDuration=(2+Math.random()*4)+'s';e.style.fontSize=(14+Math.random()*22)+'px';document.body.appendChild(e);setTimeout(()=>e.remove(),6500)}document.getElementById('end').textContent='Happy Birthday, Yadav ji. I love you ❤️'}
+</script>
+</body></html>
